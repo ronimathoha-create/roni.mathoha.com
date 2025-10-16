@@ -1,0 +1,125 @@
+
+C:\Users\masro\develop>cd flutter
+
+C:\Users\masro\develop\flutter>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 6849-B6CE
+
+ Directory of C:\Users\masro\develop\flutter
+
+29/09/2025  06:08    <DIR>          .
+29/09/2025  05:59    <DIR>          ..
+29/09/2025  05:59           218.458 .ci.yaml
+29/09/2025  05:59    <DIR>          .dart_tool
+29/09/2025  05:59    <DIR>          .git
+29/09/2025  05:59               858 .gitattributes
+29/09/2025  05:59    <DIR>          .github
+29/09/2025  05:59             3.857 .gitignore
+29/09/2025  05:59    <DIR>          .idea
+29/09/2025  05:59    <DIR>          .pub-preload-cache
+29/09/2025  05:59    <DIR>          .vscode
+29/09/2025  05:59            12.582 analysis_options.yaml
+29/09/2025  05:59             5.305 AUTHORS
+29/09/2025  06:02    <DIR>          bin
+29/09/2025  06:02    <DIR>          buildtools
+29/09/2025  05:59            93.842 CHANGELOG.md
+29/09/2025  05:59             2.447 CODEOWNERS
+29/09/2025  05:59             2.921 CODE_OF_CONDUCT.md
+29/09/2025  05:59            11.733 CONTRIBUTING.md
+29/09/2025  05:59             1.861 dartdoc_options.yaml
+29/09/2025  05:59            39.197 DEPS
+29/09/2025  06:04    <DIR>          dev
+29/09/2025  06:04    <DIR>          docs
+29/09/2025  06:04    <DIR>          engine
+29/09/2025  06:07    <DIR>          examples
+29/09/2025  05:59             1.731 flutter_console.bat
+29/09/2025  05:59               303 flutter_root.iml
+29/09/2025  05:59             1.544 LICENSE
+29/09/2025  06:08    <DIR>          packages
+29/09/2025  05:59             1.124 PATENT_GRANT
+29/09/2025  05:59            34.018 pubspec.lock
+29/09/2025  05:59             5.958 pubspec.yaml
+29/09/2025  05:59             7.102 README.md
+29/09/2025  05:59            29.722 TESTOWNERS
+29/09/2025  06:08    <DIR>          third_party
+29/09/2025  05:59                 6 version
+              20 File(s)        474.569 bytes
+              16 Dir(s)  21.437.775.872 bytes free
+
+C:\Users\masro\develop\flutter>flutter
+'flutter' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\masro\develop\flutter>cd
+C:\Users\masro\develop\flutter
+
+C:\Users\masro\develop\flutter>cd bin
+
+C:\Users\masro\develop\flutter\bin>flutter
+Building flutter tool...
+Running pub upgrade...
+Resolving dependencies... (4.9s)
+Downloading packages... (2:16.2s)
+Got dependencies.
+Manage your Flutter app development.
+
+Common commands:
+
+  flutter create <output directory>
+    Create a new Flutter project in the specified directory.
+
+  flutter run [options]
+    Run your Flutter application on an attached device or in an emulator.
+
+Usage: flutter <command> [arguments]
+
+Global options:
+-h, --help                  Print this usage information.
+-v, --verbose               Noisy logging, including all shell commands executed.
+                            If used with "--help", shows hidden options. If used with "flutter doctor", shows additional
+                            diagnostic information. (Use "-vv" to force verbose logging in those cases.)
+-d, --device-id             Target device id or name (prefixes allowed).
+    --version               Reports the version of this tool.
+    --enable-analytics      Enable telemetry reporting each time a flutter or dart command runs.
+    --disable-analytics     Disable telemetry reporting each time a flutter or dart command runs, until it is
+                            re-enabled.
+    --suppress-analytics    Suppress analytics reporting for the current CLI invocation.
+
+Available commands:
+
+Flutter SDK
+  bash-completion   Output command line shell completion setup scripts.
+  channel           List or switch Flutter channels.
+  config            Configure Flutter settings.
+  doctor            Show information about the installed tooling.
+  downgrade         Downgrade Flutter to the last active version for the current channel.
+  precache          Populate the Flutter tool's cache of binary artifacts.
+  upgrade           Upgrade your copy of Flutter.
+
+Project
+  analyze           Analyze the project's Dart code.
+  assemble          Assemble and build Flutter resources.
+  build             Build an executable app or install bundle.
+  clean             Delete the build/ and .dart_tool/ directories.
+  create            Create a new Flutter project.
+  drive             Builds and installs the app, and runs a Dart program that connects to the app, often to run
+                    externally facing integration tests, such as with package:test and package:flutter_driver.
+  gen-l10n          Generate localizations for the current project.
+  pub               Commands for managing Flutter packages.
+  run               Run your Flutter app on an attached device.
+  test              Run Flutter unit tests for the current project.
+
+Tools & Devices
+  attach            Attach to a running app.
+  custom-devices    List, reset, add and delete custom devices.
+  devices           List all connected devices.
+  emulators         List, launch and create emulators.
+  install           Install a Flutter app on an attached device.
+  logs              Show log output for running Flutter apps.
+  screenshot        Take a screenshot from a connected device.
+  symbolize         Symbolize a stack trace from an AOT-compiled Flutter app.
+
+Run "flutter help <command>" for more information about a command.
+Run "flutter help -v" for verbose help output, including less commonly used options.
+
+C:\Users\masro\develop\flutter\bin>
